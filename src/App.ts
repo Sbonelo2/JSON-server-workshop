@@ -32,3 +32,27 @@ async function fetchData() {
   console.log(characters[5]);
 }
 fetchData();
+
+// function noCharacter data(root: HTMLElement, message: string);
+
+// let root = document.getElementById'as HTMLthen | null'
+// function noCharacterData(root: HTMLElement, message: string): void {
+//   root.textContent = message;
+// }
+
+
+// let root = document.getElementById("root") as HTMLElement;
+
+// function noCharacterData(root: HTMLElement, message: string): void {
+//   rootElement.innerHtml = message;
+// }
+
+// noCharacterData(root,"There are no characters to display")
+
+let root = document.getElementById("root") as HTMLElement;
+
+function noCharacterData(root: HTMLElement, message: string): void {
+  root.innerHTML = message; // fixed property + variable name
+}
+
+noCharacterData(root, "There are no characters to display");
